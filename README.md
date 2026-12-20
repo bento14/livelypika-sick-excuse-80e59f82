@@ -12,10 +12,12 @@ one line, at most 160 characters, judged two at a time.
 `main.py` writes the entry to `/output/entry.txt` (or
 `$MAKEFUN_OUTPUT_DIR/entry.txt` when set):
 
-> Sorry, boss, I can't come in: last night's leftovers have unionized and are staging a walkout through me.
+> Sorry, boss, I can't come in: I coughed so hard my ancestors appeared, checked my fever, and called in sick for me.
 
-105 characters. The 25 candidates, sliced rubric, head-to-head
-gate, and 5-pass edit behind the choice are in `CANDIDATES.md`.
+115 characters. The 25 candidates per version, sliced rubric,
+head-to-head gate against v1, and 5-pass edit behind the
+choice are in `CANDIDATES.md`. v2 replaces v1's unionized
+leftovers (rank fell 379th to 1369th) with a physical scene.
 
 Run it the way the grader does:
 
