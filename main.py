@@ -42,6 +42,8 @@ def validate_entry(entry: str) -> str:
         raise ValueError("excuse is addressed to the boss")
     if "fever" not in entry:
         raise ValueError("the sickness stays concrete")
+    if "ancestors appeared" not in entry:
+        raise ValueError("the cough must summon the ancestors")
     if not entry.endswith("for me."):
         raise ValueError("punchline lands last")
     return entry
