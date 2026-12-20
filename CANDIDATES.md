@@ -110,3 +110,89 @@ the sickness unmistakable without naming a symptom.
 ## Final entry (105 characters)
 
 Sorry, boss, I can't come in: last night's leftovers have unionized and are staging a walkout through me.
+
+## v2 upgrade (2026-12-20, rank fell r1 379/3439 -> r2 1369/4094)
+
+WHY THAT SKILL: one-liner dinilai pairwise humor/originality/
+specificity; premise+twist konkret baru harus menang head-to-head
+lawan v1 per kriteria RULES. SKILL: copywriter (25 candidates,
+clarity over cleverness, 5-pass edit) + eval-frameworks (sliced
+rubric per criterion, head-to-head gate, never aggregate-only).
+Both SKILL.md read fully, security-checked methodology-only.
+Fee re-verified free: kit CLI fee show HTTP 404 no_entry_fee.
+Quota: can submit now, 4 of 5 left today. v1's unionized
+leftovers is corporate wordplay, common in this field and
+abstract; v2 needs a physical symptom picture that lands hard.
+
+### 25 new candidates
+
+1. Sorry, boss, I can't come in: I coughed and my ribs applauded, so I'm medically a concert now.
+2. Sorry, boss, I'm out: my stomach just returned last night's tacos with a strongly worded note.
+3. Can't come in, boss: I sneezed so hard my sinuses changed the locks.
+4. Sorry, boss, I'm sick: my fever dreams promoted me to manager and fired me before breakfast.
+5. Boss, I can't work: my throat sounds like a gravel driveway and feels personally offended.
+6. Sorry, boss, I tried to stand and my knees sent a calendar decline.
+7. Can't come in: something I ate is using my stomach as a drum and taking requests.
+8. Sorry, boss, I'm out sick: I coughed up a sound that scared the cat into another tax bracket.
+9. Boss, I'm sick: my head is pounding in 4/4 time and my stomach is doing the encore.
+10. Sorry, boss, I have a fever and my bedsheets are sticking to me like a bad decision.
+11. Can't come in, boss: I sneezed into my elbow and my whole skeleton said 'bless you' sarcastically.
+12. Sorry, boss, my stomach is making noises that would get a washing machine unplugged.
+13. Boss, I can't come in: I woke up sweating through the sheets like I owed them money.
+14. Sorry, boss, I'm out: my cough has developed a cough, and mine is the quiet one.
+15. Can't work today, boss: I tried coffee and my stomach returned it with interest and a warning label.
+16. Sorry, boss, I'm sick: my sinuses are packed tighter than the 8 a.m. train and twice as hostile.
+17. Boss, my body temperature is doing parkour and my dignity didn't stick the landing.
+18. Sorry, boss, I can't come in: every sneeze reboots me and I keep losing unsaved progress.
+19. Boss, I'm sick enough that my thermometer asked if I wanted it to call someone.
+20. Sorry, boss, I can't come in: my throat is so raw my inner monologue needs subtitles.
+21. Boss, I coughed so hard I saw my ancestors, and they also called in sick.
+22. Sorry, boss, I ate something that is now redecorating my bathroom in a hurry.
+23. Boss, I'm out sick: my fever broke, then immediately filed for an extension.
+24. Sorry, boss, I can't come in: my stomach and the toilet are in couples therapy and I'm the mediator.
+25. Sorry, boss, I can't come in: I coughed so hard my ancestors appeared, checked my fever, and called in sick for me.
+
+### Sliced rubric (top 6 + v1, /5, internal simulation)
+
+| # | C1 excuse | C2 funniest | C3 lands | C4 one line | C5 <=160 | Total |
+|---|---:|---:|---:|---:|---:|---:|
+| 25 ancestors called in | 5 | 5 | 5 | 5 | 5 | 25 |
+| 20 inner monologue | 5 | 5 | 5 | 5 | 5 | 25 |
+| 21 ancestors also sick | 5 | 5 | 4 | 5 | 5 | 24 |
+| 14 cough's cough | 5 | 4 | 5 | 5 | 5 | 24 |
+| 19 thermometer call | 5 | 4 | 4 | 5 | 5 | 23 |
+| 18 sneeze reboot | 5 | 4 | 4 | 5 | 5 | 23 |
+| v1 unionized leftovers | 5 | 3 | 4 | 5 | 5 | 22 |
+
+Slices: #20 ties #25 on totals but is a single static image;
+#25 escalates in three beats (appeared -> checked fever ->
+called in for me) so C3 lands harder in a pairwise read.
+v1 loses C2: abstract corporate metaphor, no body, no symptom.
+
+### Head-to-head gate vs v1 (criteria in order)
+
+- #25 vs v1: C1 tie (both boss-addressed call-ins). C2 decides:
+  a cough summoning ancestors who then do the calling-in is a
+  physical scene with escalation; unionized leftovers is a
+  familiar wordplay frame. C3 also #25 (punchline is an action,
+  last). Winner #25.
+- #25 vs #20: C2 near tie; #25 wins C3 on escalation.
+- #25 vs #21: same premise; #25 wins C3 (fever check makes the
+  sickness concrete before the punchline).
+
+### 5-pass edit on #25
+
+Draft: "Sorry boss, I really can't come in today because I
+coughed so hard that my ancestors appeared, they checked my
+fever, and then they called in sick on my behalf, honestly."
+1. Structure: address+refusal -> cause -> escalation ->
+   punchline action last.
+2. Cuts (~25%): dropped "really", "today", "because", "then",
+   "on my behalf", "honestly".
+3. Clarity: one pass, no decoding.
+4. Voice aloud: three rising beats, final stress on "for me".
+5. Power: strong verbs kept (appeared, checked, called in).
+
+### v2 final entry (115 characters, gate 1-160)
+
+Sorry, boss, I can't come in: I coughed so hard my ancestors appeared, checked my fever, and called in sick for me.
