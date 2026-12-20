@@ -8,6 +8,7 @@ so the punchline lands on the final two words.
 """
 
 import os
+from pathlib import Path
 
 # Second editing pass: the line is assembled from its three beats so
 # each can be checked against the criterion it carries — address
@@ -19,22 +20,47 @@ PUNCHLINE = "are staging a walkout through me"
 CHAR_CAP = 160
 
 
-def build_entry() -> str:
-    entry = f"{ADDRESS}: {CAUSE} and {PUNCHLINE}."
-    assert 1 <= len(entry) <= CHAR_CAP, len(entry)
-    assert "\n" not in entry, "must stay one line"
-    assert "boss" in entry, "excuse is addressed to the boss"
-    assert entry.endswith("through me."), "punchline lands last"
-    assert entry.strip(), "not only white space"
+def validate_entry(entry: str) -> str:
+    """Gate-check the assembled line; raise (not assert, so the
+    checks survive `python -O`) on any rule the bounty states."""
+    if not 1 <= len(entry) <= CHAR_CAP:
+        raise ValueError(f"entry is {len(entry)} chars, gate is 1-{CHAR_CAP}")
+    if entry != entry.strip() or not entry.strip():
+        raise ValueError("entry must not have surrounding white space")
+    if any(ch in entry for ch in "\n\r\t"):
+        raise ValueError("must stay one line")
+    if "  " in entry:
+        raise ValueError("no double spaces")
+    if "boss" not in entry:
+        raise ValueError("excuse is addressed to the boss")
+    if not entry.endswith("through me."):
+        raise ValueError("punchline lands last")
     return entry
+
+
+def build_entry() -> str:
+    for beat in (ADDRESS, CAUSE, PUNCHLINE):
+        if not beat or beat != beat.strip():
+            raise ValueError(f"malformed beat: {beat!r}")
+    return validate_entry(f"{ADDRESS}: {CAUSE} and {PUNCHLINE}.")
+
+
+def write_entry(entry: str, out_dir: Path) -> Path:
+    """Write entry.txt atomically (temp file + rename in the same
+    directory) so a grader never reads a half-written entry, with
+    no trailing newline added."""
+    out_dir.mkdir(parents=True, exist_ok=True)
+    target = out_dir / "entry.txt"
+    tmp = out_dir / ".entry.txt.tmp"
+    tmp.write_bytes(entry.encode("utf-8"))
+    os.replace(tmp, target)
+    return target
 
 
 def main() -> None:
     entry = build_entry()
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(entry)
+    out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    write_entry(entry, out_dir)
     print(len(entry), entry)
 
 
